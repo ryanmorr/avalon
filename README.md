@@ -2,7 +2,6 @@
 
 [![Version Badge][version-image]][project-url]
 [![License][license-image]][license-url]
-[![Build Status][build-image]][build-url]
 
 > JavaScript micro-framework for building single page web applications
 
@@ -362,7 +361,5 @@ This project is dedicated to the public domain as described by the [Unlicense](h
 
 [project-url]: https://github.com/ryanmorr/avalon
 [version-image]: https://img.shields.io/github/package-json/v/ryanmorr/avalon?color=blue&style=flat-square
-[build-url]: https://github.com/ryanmorr/avalon/actions
-[build-image]: https://img.shields.io/github/actions/workflow/status/ryanmorr/avalon/node.js.yml?style=flat-square
 [license-image]: https://img.shields.io/github/license/ryanmorr/avalon?color=blue&style=flat-square
 [license-url]: UNLICENSE
